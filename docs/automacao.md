@@ -46,6 +46,16 @@ Notícia para quem tem site pequeno: o que mudou e o que muda para o site dele. 
 resultado, sem tom de propaganda, falha de segurança com quem é afetado e qual versão corrige, nada
 inventado, 400+ palavras, links só das listas permitidas.
 
+## Fontes para volume (migration 015, 2026-11-29)
+
+Em 28 e 29/11 o robô ficou ~34 h sem pauta nova e não publicou nada no dia 29: não era falha (coleta e publicação rodando,
+15 fontes sem erro), as fontes é que quase não publicaram (Thanksgiving + fim de semana) e a Search Engine Land tinha saído.
+Entraram Search Engine Roundtable (google, peso 8, várias notícias por dia), Patchstack (seguranca, 6, falhas em WordPress) e
+BleepingComputer (seguranca, 4, **genérica**: só passa com assunto de sites). O filtro agora também barra os resumos da
+Roundtable ("Daily Search Forum Recap", "Search News Buzz Video Recap") e notícias de anúncios pagos (Google Ads, Merchant
+Center, Microsoft Advertising). Testadas e fora: PPC Land (feed com verbetes de glossário), Sucuri e Mozilla (quase parados).
+Se o robô parecer "fora do ar", olhar primeiro `/api/cron/status`: "Fila vazia" seguido de "0 novos na fila" é falta de pauta.
+
 ## Fontes de IA (migration 007, 2026-11-17)
 
 Feeds conferidos com curl: GitHub Blog (categoria IA, peso 6), Make WordPress AI (6), OpenAI News (4), Vercel Blog (4) e Tecnoblog

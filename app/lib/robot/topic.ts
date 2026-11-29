@@ -8,7 +8,7 @@ export const SKIP_PATTERNS: [RegExp, string][] = [
   [/\bbest .{0,40} (plugins?|themes?|tools?|hosting|builders?|apps?)\b|\btop \d+\b|\b\d+ best\b|\bdeals?\b|\bblack friday\b|\bcoupon\b|\bdiscount\b/i, "lista de 'melhores', promoção ou cupom"],
   [/\bpodcast\b|\bquiz\b|\bgiveaway\b|\bsweepstakes\b|\bwebinar\b|\bhiring\b|\bjob(s)? (opening|board)\b/i, "podcast, quiz, sorteio, webinar ou vaga"],
   [/\bopinion\b|\bop-ed\b|\bcolumn:\b|\bi (think|believe)\b|\bwhy i\b/i, "texto de opinião"],
-  [/\b(daily|weekly) (recap|roundup|newsletter|digest)\b|\bthis week in\b|\bweekly wordpress news\b/i, "resumo/newsletter de outro veículo"],
+  [/\b(daily|weekly) (recap|roundup|newsletter|digest)\b|\bthis week in\b|\bweekly wordpress news\b|\bsearch forum recap\b|\bvideo recap\b|\bsearch news buzz\b/i, "resumo/newsletter de outro veículo"],
   [/\bmeeting (notes|summary|recap|agenda)\b|\bdev chat\b|\bteam meeting\b/i, "ata de reunião"],
 ];
 
@@ -20,11 +20,12 @@ export const OFF_TOPIC_PATTERNS: [RegExp, string][] = [
   [/\b(bitcoin|crypto(currency|currencies)?|ethereum|blockchain|nfts?|web3)\b/i, "fora do assunto: criptomoedas"],
   [/\b(election|trump|biden|congress|senate|white house|ukraine|gaza|israel|tariffs?|war)\b/i, "fora do assunto: política e guerra"],
   [/\b(nfl|nba|mlb|world cup|olympics|premier league|oscars?|grammys?|box office|movie|netflix|disney|spotify|taylor swift)\b/i, "fora do assunto: esporte e entretenimento"],
+  [/\b(google ads|microsoft advertising|merchant center|performance max|ppc|chatgpt ads|ads? (from|in) (copilot|chatgpt))\b/i, "fora do assunto: anúncios pagos (Google Ads e parecidos)"],
   [/\b(ceo|chief executive)\b.{0,40}\b(resign\w*|steps? down|fired|ousted)\b|\b(resign\w*|steps? down)\b.{0,40}\b(ceo|chief executive)\b/i, "fora do assunto: troca de comando de empresa"],
 ];
 
 /** Fontes amplas demais (cobrem tecnologia ou IA em geral): a pauta só entra se tiver assunto de sites ou de IA para sites. */
-export const GENERIC_FEEDS = new Set(["The Verge (IA)", "GitHub Blog (IA)", "OpenAI News", "Vercel Blog", "Tecnoblog"]);
+export const GENERIC_FEEDS = new Set(["The Verge (IA)", "GitHub Blog (IA)", "OpenAI News", "Vercel Blog", "Tecnoblog", "BleepingComputer"]);
 
 /** Assuntos de quem cria e cuida de sites. Procurado no título e no início do resumo. */
 const SITE_TOPIC =
