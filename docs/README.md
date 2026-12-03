@@ -70,7 +70,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 | 2 | Mídia kit em `/anuncie` (piloto para animeprofile, respawnou e vibecoin): plano em [midia-kit.md](midia-kit.md) | ✅ (feito em 2026-11-19; 10 recomendações aprovadas pelo dono; 27 testes; `/anuncie` com PDF por CSS de impressão em 2 páginas) |
 | 2 | Ferramenta "Quanto custa um site" (orçamento de site, `/ferramentas/quanto-custa-um-site`, 100% no navegador, premissas com data que vence, rascunho em `criasite_orcamento`): plano em [orcamento-site.md](orcamento-site.md) | ✅ no ar em 2026-11-19 (faixas conferidas pelo dono; revisar premissas até 2027-05) |
 | 2 | Painel `/admin/visitas` com contador de visitas próprio, sem cookie (módulo do animeprofile): [painel-visitas.md](painel-visitas.md) | 🔄 (feito e testado localmente em 2026-11-19; falta conferir em produção, criar o Cron Job `limpeza` e o dono aprovar os textos de privacidade/cookies) |
-| 2 | Migração para a VPS (Coolify, 1º site dos 4): plano em [migracao-vps.md](migracao-vps.md), operação em [deploy-vps.md](deploy-vps.md) | ✅ no ar na VPS desde 2026-11-26 (virada sem perda: banco, imagens, robô e SSL conferidos); falta acompanhamento de 24 h e 7 dias (Parte D) |
+| 2 | Migração para a VPS (Coolify, 1º site dos 4): plano em [migracao-vps.md](migracao-vps.md), operação em [deploy-vps.md](deploy-vps.md) | ✅ no ar na VPS desde 2026-11-26 (virada sem perda: banco, imagens, robô e SSL conferidos); Parte D (24 h e 7 dias) concluída em 2026-12-03 |
 | 2 | Migração dos WordPress (levelcards, eversonsousa) para a VPS: plano em [migracao-wordpress.md](migracao-wordpress.md) | 🚫 cancelado em 2026-11-26: os sites serão recriados em React; baixados como referência para `projetos/sites-recriar/` |
 | 2 | Google Analytics 4 (G-MZJX2TZ404) + banner de cookies em 2 camadas (Estatística e Anúncios separados, Modo de Consentimento v2): módulo `app/analytics/` copiado do animeprofile (plano em `animeprofile/docs/plano-google-analytics.md`) | ✅ (no ar em 2026-11-28; banner e DebugView conferidos pelo dono, painel do GA ajustado) |
 | 2 | Mais ferramentas: paleta, slug, proposta para cliente (freelancer) | 💤 |
@@ -82,7 +82,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
    29/11: "robô fora do ar" era fila vazia (fontes paradas no Thanksgiving), não falha; migration 015 pôs 3 fontes com volume diário
    (Search Engine Roundtable, Patchstack, BleepingComputer) e o filtro barra resumos e Google Ads ([automacao.md](automacao.md)).
    ✅ 03/12: as 3 fontes novas coletam sem erro e rendem notícia (desde 29/11: 8 itens usados, 12 na fila; 17 publicações de 29/11 a 03/12).
-   ✅ 03/12: domínio sslip.io removido e dumps apagados. Falta: TTL 3600 em `@` e `www` na zona da Hostinger (em 2026-12-03: `@` 1800, `www` 300).
+   ✅ 03/12: domínio sslip.io removido e dumps apagados. TTL de `@` e `www` em 3600 (feito em 2026-12-03).
    Backup externo (Backblaze B2) quando o dono criar a conta. Depois: migrar respawnou e vibecoin com o mesmo módulo (Partes B–F).
 1. **Robô: filtro de assunto** ✅ feito em 2026-11-16 (`app/lib/robot/topic.ts`). A fonte The Verge IA **fica** (decisão do dono,
    2026-11-17): com o filtro, só passa com assunto de sites. Decisão do dono (2026-11-17): a notícia da **Nvidia** será excluída por ele
@@ -113,7 +113,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 
 ## Pendências suas
 - **Cloud Startup:** a conta está vazia desde 2026-11-26 (os 2 WordPress foram apagados; referência em `projetos/sites-recriar/`). Os e-mails dos 6 domínios são assinaturas próprias ("Free Business Email") — confirmar com o suporte que continuam depois de cancelar o plano, antes de pedir o reembolso.
-- **VPS:** TTL 3600 em `@` e `www` na zona da Hostinger (em 2026-12-03: `@` 1800, `www` 300). Opcional: criar conta grátis no Backblaze B2 para o backup externo do banco.
+- **VPS:** Opcional: criar conta grátis no Backblaze B2 para o backup externo do banco.
 - **E-mail:** `contato@criasite.app` é brinde do Cloud Startup (conferido em 2026-11-25): pedir o reembolso do plano só depois de levar os e-mails dos 6 domínios para outro lugar (Caixa de entrada do `PLANEJAMENTO.md`).
 - ✅ Cron Job `limpeza` criado pelo dono em 2026-11-25 (`0,30 7 * * *`, roda às 7h00 e 7h30 UTC; inofensivo rodar duas vezes) e conferido: a chamada devolveu ok e apagou 19 códigos antigos de `visit_seen`.
 - **Search Console:** relatório de 2026-11-24 analisado (ver `decisoes.md`): corrigido `/busca` (robots.txt) e o `SearchAction`; o resto é site novo. Sitemap (agora com as editorias) reenviado pelo dono em 2026-11-25. Dono: pedir indexação das 10 páginas principais pela Inspeção de URL (opcional) e **reexportar o relatório por volta de 02/12 a 09/12** para eu analisar.
