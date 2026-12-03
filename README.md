@@ -94,7 +94,7 @@ O registro completo está em [`docs/decisoes.md`](docs/decisoes.md). Alguns exem
 
 A pasta [`docs/`](docs/README.md) tem o status do projeto e os detalhes de cada parte:
 [arquitetura](docs/arquitetura.md) · [ferramentas](docs/ferramentas.md) · [robô](docs/automacao.md) ·
-[deploy](docs/deploy-hostinger.md) · [decisões](docs/decisoes.md)
+[deploy](docs/deploy-vps.md) · [decisões](docs/decisoes.md)
 
 ## Licença
 

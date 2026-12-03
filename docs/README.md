@@ -82,7 +82,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
    29/11: "robô fora do ar" era fila vazia (fontes paradas no Thanksgiving), não falha; migration 015 pôs 3 fontes com volume diário
    (Search Engine Roundtable, Patchstack, BleepingComputer) e o filtro barra resumos e Google Ads ([automacao.md](automacao.md)).
    ✅ 03/12: as 3 fontes novas coletam sem erro e rendem notícia (desde 29/11: 8 itens usados, 12 na fila; 17 publicações de 29/11 a 03/12).
-   03/12: TTL de `www` para 3600 (o `@` já está em 1800), tirar o domínio sslip.io, apagar `/root/migracao/*`.
+   ✅ 03/12: domínio sslip.io removido e dumps apagados. Falta: TTL 3600 em `@` e `www` na zona da Hostinger (em 2026-12-03: `@` 1800, `www` 300).
    Backup externo (Backblaze B2) quando o dono criar a conta. Depois: migrar respawnou e vibecoin com o mesmo módulo (Partes B–F).
 1. **Robô: filtro de assunto** ✅ feito em 2026-11-16 (`app/lib/robot/topic.ts`). A fonte The Verge IA **fica** (decisão do dono,
    2026-11-17): com o filtro, só passa com assunto de sites. Decisão do dono (2026-11-17): a notícia da **Nvidia** será excluída por ele
@@ -113,7 +113,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 
 ## Pendências suas
 - **Cloud Startup:** a conta está vazia desde 2026-11-26 (os 2 WordPress foram apagados; referência em `projetos/sites-recriar/`). Os e-mails dos 6 domínios são assinaturas próprias ("Free Business Email") — confirmar com o suporte que continuam depois de cancelar o plano, antes de pedir o reembolso.
-- **VPS:** depois do acompanhamento de 7 dias (por volta de 03/12), apagar `projetos\_migracao\criasite-*.sql`. Opcional: criar conta grátis no Backblaze B2 para o backup externo do banco.
+- **VPS:** TTL 3600 em `@` e `www` na zona da Hostinger (em 2026-12-03: `@` 1800, `www` 300). Opcional: criar conta grátis no Backblaze B2 para o backup externo do banco.
 - **E-mail:** `contato@criasite.app` é brinde do Cloud Startup (conferido em 2026-11-25): pedir o reembolso do plano só depois de levar os e-mails dos 6 domínios para outro lugar (Caixa de entrada do `PLANEJAMENTO.md`).
 - ✅ Cron Job `limpeza` criado pelo dono em 2026-11-25 (`0,30 7 * * *`, roda às 7h00 e 7h30 UTC; inofensivo rodar duas vezes) e conferido: a chamada devolveu ok e apagou 19 códigos antigos de `visit_seen`.
 - **Search Console:** relatório de 2026-11-24 analisado (ver `decisoes.md`): corrigido `/busca` (robots.txt) e o `SearchAction`; o resto é site novo. Sitemap (agora com as editorias) reenviado pelo dono em 2026-11-25. Dono: pedir indexação das 10 páginas principais pela Inspeção de URL (opcional) e **reexportar o relatório por volta de 02/12 a 09/12** para eu analisar.

@@ -9,7 +9,7 @@ Status: ✅ no ar na VPS desde **2026-11-26** (virada às 11:41–12:05 de Bras�
 | Painel | Coolify 4 em `https://painel.criasite.app` (2FA). Porta 8000 fechada. Acesso de emergência: SSH root só por chave |
 | App | projeto `criasite` → app `criasite`, build pelo `Dockerfile` da raiz, porta 3000, healthcheck `/robots.txt`, 768 MB |
 | Deploy | **auto-deploy a cada push** na `main` (GitHub App `coolify-sites-evssousa`), troca sem queda (testado) |
-| Domínios | `https://criasite.app` (principal), `https://www.criasite.app` (301 para o principal), `https://criasite.189-24-17-85.sslip.io` (ensaio, com noindex; tirar depois de 7 dias) |
+| Domínios | `https://criasite.app` (principal), `https://www.criasite.app` (301 para o principal) (o endereço temporário de ensaio saiu em 2026-12-03) |
 | SSL | Let's Encrypt pelo Traefik do Coolify, renovação automática |
 | Banco | MariaDB 11.8 compartilhado `mariadb-sites` (projeto `bancos`), banco e usuário `criasite`; `DB_HOST` = nome interno do serviço. Sem porta pública. Migrations rodam a cada início do app |
 | Imagens | `/srv/sites/criasite/media` no servidor → `/data/media` no container (`MEDIA_DIR` no Dockerfile) |
