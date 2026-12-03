@@ -112,7 +112,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
    3 menus: Painel (Resumo · Visitas), Matérias e Configuração (Robô · Fila · Fontes · Geral); seção "Como levar para outro site".
 
 ## Pendências suas
-- **Cloud Startup:** a conta está vazia desde 2026-11-26 (os 2 WordPress foram apagados; referência em `projetos/sites-recriar/`). Os e-mails dos 4 sites estão no Zoho (confirmado em 2026-12-03); `levelcards` e `eversonsousa` ainda usam o e-mail da Hostinger (MX conferido em 2026-12-03): confirmar com o suporte que eles continuam antes de cancelar o plano ou fechar o reembolso.
+- **Cloud Startup:** ✅ plano cancelado e reembolso solicitado (dono, 2026-12-03); acompanhar o valor cair. Os e-mails dos 4 sites estão no Zoho; `levelcards` e `eversonsousa` seguem no e-mail da Hostinger (pedidos "Free Business Email" ativos até 2027-11-14, conferido pela API em 2026-12-03).
 - **VPS:** Opcional: criar conta grátis no Backblaze B2 para o backup externo do banco.
 - ✅ Cron Job `limpeza` criado pelo dono em 2026-11-25 (`0,30 7 * * *`, roda às 7h00 e 7h30 UTC; inofensivo rodar duas vezes) e conferido: a chamada devolveu ok e apagou 19 códigos antigos de `visit_seen`.
 - **Search Console:** relatório de 2026-11-24 analisado (ver `decisoes.md`): corrigido `/busca` (robots.txt) e o `SearchAction`; o resto é site novo. Sitemap (agora com as editorias) reenviado pelo dono em 2026-11-25. Dono: pedir indexação das 10 páginas principais pela Inspeção de URL (opcional) e **reexportar o relatório por volta de 02/12 a 09/12** para eu analisar.
