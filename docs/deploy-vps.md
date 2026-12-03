@@ -42,4 +42,4 @@ segundos). Tirar um domínio só apaga roteadores e é seguro. Para **mudar** um
 
 **Apagado em 2026-11-26** a pedido do dono (não haverá volta). A exclusão apagou arquivos e banco antigos e o
 registro `ftp` da zona; `@`, `www`, `painel`, MX, SPF, DKIM, DMARC e a verificação do Google ficaram. A caixa
-`contato@criasite.app` (pedido de e-mail separado, brinde do Cloud Startup) continua ativa.
+`contato@criasite.app` está no Zoho Mail desde 2026-11-26; em uso pelo dono (confirmado em 2026-12-03).
