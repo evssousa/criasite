@@ -81,7 +81,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 0. **VPS — acompanhamento (Parte D de [migracao-vps.md](migracao-vps.md)):** 27/11: 24 h conferidas (backup das 06:30 UTC com os 4 bancos, `limpeza` ok, `/admin/visitas` contando, 4 matérias em 24 h; a fonte Search Engine Land dava HTTP 403 em toda coleta: desativada pela migration 014 em 2026-11-28).
    29/11: "robô fora do ar" era fila vazia (fontes paradas no Thanksgiving), não falha; migration 015 pôs 3 fontes com volume diário
    (Search Engine Roundtable, Patchstack, BleepingComputer) e o filtro barra resumos e Google Ads ([automacao.md](automacao.md)).
-   **30/11: conferir em `/api/cron/status` se as fontes novas encheram a fila e se saiu notícia.**
+   ✅ 03/12: as 3 fontes novas coletam sem erro e rendem notícia (desde 29/11: 8 itens usados, 12 na fila; 17 publicações de 29/11 a 03/12).
    03/12: TTL de `www` para 3600 (o `@` já está em 1800), tirar o domínio sslip.io, apagar `/root/migracao/*`.
    Backup externo (Backblaze B2) quando o dono criar a conta. Depois: migrar respawnou e vibecoin com o mesmo módulo (Partes B–F).
 1. **Robô: filtro de assunto** ✅ feito em 2026-11-16 (`app/lib/robot/topic.ts`). A fonte The Verge IA **fica** (decisão do dono,
@@ -108,6 +108,8 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 6. **Quanto custa um site**: no ar (2026-11-19). Revisar as premissas de `app/lib/orcamento/data.ts` até 2027-05 (o teste falha se vencer). Conferido em produção em 2026-11-19 (tela, sitemap, trilha, 4 guias com o link; migration 010 aplicada no deploy).
 7. **Google Analytics:** ligado em 2026-11-28 (`GA_MEASUREMENT_ID` criado pela API do Coolify e app reiniciado; o loader da raiz já entrega `G-MZJX2TZ404`; /, /cookies e /privacidade respondem 200). ✅ Banner e DebugView conferidos pelo dono no mesmo dia. Nada pendente.
 8. Com ~20 notícias (já são 22 no feed, falta limpar as fora do assunto) e os 12 guias, pedir o AdSense.
+9. Juntar menus do admin conforme `respawnou/docs/admin-menus.md` (depois do respawnou ficar pronto e aprovado). Aqui ficam
+   3 menus: Painel (Resumo · Visitas), Matérias e Configuração (Robô · Fila · Fontes · Geral); seção "Como levar para outro site".
 
 ## Pendências suas
 - **Cloud Startup:** a conta está vazia desde 2026-11-26 (os 2 WordPress foram apagados; referência em `projetos/sites-recriar/`). Os e-mails dos 6 domínios são assinaturas próprias ("Free Business Email") — confirmar com o suporte que continuam depois de cancelar o plano, antes de pedir o reembolso.
