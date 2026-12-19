@@ -116,6 +116,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 - **VPS:** Opcional: criar conta grátis no Backblaze B2 para o backup externo do banco.
 - ✅ Cron Job `limpeza` criado pelo dono em 2026-11-25 (`0,30 7 * * *`, roda às 7h00 e 7h30 UTC; inofensivo rodar duas vezes) e conferido: a chamada devolveu ok e apagou 19 códigos antigos de `visit_seen`.
 - **Search Console:** relatório de 2026-11-24 analisado (ver `decisoes.md`): corrigido `/busca` (robots.txt) e o `SearchAction`; o resto é site novo. Sitemap (agora com as editorias) reenviado pelo dono em 2026-11-25. Dono: pedir indexação das 10 páginas principais pela Inspeção de URL (opcional) e **reexportar o relatório por volta de 02/12 a 09/12** para eu analisar.
+- **Search Console (2026-12-19):** relatório reexportado e analisado (ver `decisoes.md`): 209 indexadas, 116 não; o que preocupa são 37 "noindex" e 37 "bloqueada pelo robots.txt" (provável `/busca?q=`). **Dono:** exportar a lista de endereços desses dois motivos (clicar no motivo → Exportar) para fechar o diagnóstico.
 - ✅ Aprovados pelo dono em 2026-11-24: os guias de privacidade e de cookies, e o texto novo de `/privacidade` e `/cookies` (os 2 links de exemplo nos guias ficam).
 - ✅ Painel `/admin/visitas` conferido em produção pelo dono em 2026-11-24 ("Hoje" sobe ao navegar).
 
