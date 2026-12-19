@@ -126,7 +126,7 @@ export default function PostPage({ loaderData }: Route.ComponentProps) {
                 <ul aria-label="Tópicos" className="flex flex-wrap gap-2">
                   {post.tags.map((t) => (
                     <li key={t}>
-                      <Link to={`/busca?q=${encodeURIComponent(t)}`} className="inline-flex min-h-9 items-center rounded-full border border-line-2 bg-card px-3 text-sm hover:border-violet hover:text-violet">
+                      <Link to={`/busca?q=${encodeURIComponent(t)}`} rel="nofollow" className="inline-flex min-h-9 items-center rounded-full border border-line-2 bg-card px-3 text-sm hover:border-violet hover:text-violet">
                         #{t}
                       </Link>
                     </li>

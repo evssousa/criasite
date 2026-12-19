@@ -34,6 +34,13 @@ Mais recente no topo. Cada decisão diz o que foi decidido, quando e por quê.
   caixas: conferir antes do cancelamento.
 - **Pendente do dono:** 12 decisões (Parte H) e a conta do Coolify (A0, urgente).
 
+## 2026-12-19 — Search Console: 3º relatório (dados até 13/12) e `nofollow` nos chips de tag
+- **Números:** 200 indexadas (2 em 15/11, 119 em 23/11) e 208 não indexadas (inclui endereços fora do sitemap, que tem 225). Impressões baixas (9 a 64 por dia), sem tendência de alta ainda.
+- **Motivos (208):** noindex 118; bloqueada pelo robots.txt 76; detectada 5; rastreada 4; redirecionamento 3; 404 1; canônica alternativa 1. "Indexada, mas bloqueada" caiu a 0.
+- **Causa dos 118 + 76:** os chips de tópico de cada matéria (`post.tsx`) apontam para `/busca?q=<tag>`; cada tag nova vira um endereço que o Google descobre e a busca tem `noindex`. Os 76 "bloqueados" são do Disallow antigo de `/busca` (removido em 2026-11-24) e saem quando o Google rastrear de novo. São o comportamento esperado, não erro de indexação.
+- **Correção:** `rel="nofollow"` nos chips (só `post.tsx`), para o Google parar de descobrir endereços novos de busca. Os já conhecidos continuam listados como noindex (inofensivo). Sem Disallow em `/busca`, de propósito (ver `robots.ts`).
+- **Páginas reais sem indexar:** 9 (5 detectadas, 4 rastreadas), normal de site novo; sem lista de endereços no export. Redirecionamentos (3), 404 (1) e canônica alternativa (1) não identificados; sem ação até o dono exportar os endereços, se quiser.
+
 ## 2026-11-24 — Search Console: /busca fora do Disallow, sem SearchAction
 - **Relatório (exportado em 2026-11-24, dados até 15/11):** 53 não indexadas e 2 indexadas. Bloqueada pelo robots.txt: 4; redirecionamento: 1; rastreada, mas não indexada: 34; detectada, mas não indexada: 14; indexada, mas bloqueada pelo robots.txt: 1.
 - **Causa achada no site:** `/busca` tinha `noindex` e ao mesmo tempo `Disallow: /busca` no robots.txt (o Google não lê o noindex de página que não rastreia, então indexa o endereço "mesmo bloqueado"), e o JSON-LD da home trazia um `SearchAction` apontando para `/busca?q=...` (outra fonte de URLs bloqueadas). **Correção (commit 8c3050b):** tirado o `Disallow: /busca` (a página continua `noindex, follow` com canonical) e tirado o `SearchAction` (o Google aposentou a caixa de busca nos resultados em 2024). `/admin` e `/api/` continuam bloqueados.
