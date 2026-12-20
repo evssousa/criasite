@@ -43,3 +43,9 @@ segundos). Tirar um domínio só apaga roteadores e é seguro. Para **mudar** um
 **Apagado em 2026-11-26** a pedido do dono (não haverá volta). A exclusão apagou arquivos e banco antigos e o
 registro `ftp` da zona; `@`, `www`, `painel`, MX, SPF, DKIM, DMARC e a verificação do Google ficaram. A caixa
 `contato@criasite.app` está no Zoho Mail desde 2026-11-26; em uso pelo dono (confirmado em 2026-12-03).
+
+## Painel da agência (Mídia Kest)
+
+Desde 2026-12-19, `painel-midiakest.mjs` pergunta a cada minuto ao painel da Mídia Kest se o site pode ficar no ar e manda a contagem de
+páginas abertas. Variáveis no Coolify: `MIDIAKEST_URL` e `MIDIAKEST_CHAVE`; sem elas, não faz nada. Sem mensalidade, o site só sai do ar se o dono
+tirar em `/admin/sites` do painel. Se um dia houver aviso de pagamento, colocar o endereço em `livres`. Se o painel cair, o site fica como estava. Detalhes: `midiakest/docs/ecossistema.md`.
