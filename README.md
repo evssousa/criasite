@@ -29,6 +29,14 @@ fazer e cai direto na ferramenta. As ferramentas funcionam no navegador, sem cad
 arquivos para servidor nenhum. Ao lado, notícias sobre Google, WordPress, IA e segurança, sempre com o
 que muda para o site de quem lê.
 
+## A proposta
+
+Quem cuida do próprio site costuma pular de um site cheio de anúncio para outro para fazer coisas
+simples: diminuir uma foto, gerar um QR code, montar o link do WhatsApp. O CriaSite junta essas
+ferramentas num lugar só, **grátis, sem cadastro e sem mandar arquivo para servidor nenhum**, e soma
+o que a pessoa precisa saber para o site dar certo: as notícias que mudam alguma coisa para ela e uma
+trilha do domínio ao primeiro visitante. A receita vem de anúncios.
+
 ### Destaques
 
 - **14 ferramentas: 13 rodando 100% no navegador e um verificador de site fora do ar no servidor**, com proteção contra SSRF (DNS validado e fixado, bloqueio de redes internas, limite por IP e por alvo) — compressor e conversor de imagem (WebP/PNG/JPG, lote de até
@@ -67,10 +75,10 @@ que muda para o site de quem lê.
 | Frontend | React 19, React Router 8 (modo framework, SSR), Tailwind CSS 4, TypeScript |
 | Ferramentas | Canvas e `createImageBitmap` (imagens), `qrcode-generator` (QR), tudo no navegador |
 | Servidor | Node.js, Express 5 |
-| Banco | MySQL (`mysql2`), migrations SQL versionadas e aplicadas no start |
+| Banco | MariaDB (`mysql2`), migrations SQL versionadas e aplicadas no início do app |
 | Mídia | `sharp` (imagens das notícias convertidas para WebP e servidas pelo próprio site) |
 | IA | Google Gemini |
-| Hospedagem | Hostinger (app Node.js + MySQL + Cron Jobs), deploy automático a cada push |
+| Hospedagem | VPS própria com Coolify (Docker), MariaDB e tarefas agendadas, deploy automático a cada push |
 
 ## Decisões técnicas
 
@@ -84,7 +92,7 @@ O registro completo está em [`docs/decisoes.md`](docs/decisoes.md). Alguns exem
   de exemplo, o que permite construir o frontend inteiro antes do banco.
 - **Página vazia não aparece.** Editoria sem notícia fica fora do menu, da home e do sitemap, e leva
   `noindex`: o AdSense reprova sites com páginas "em construção".
-- **Jobs em segundo plano por causa da CDN.** A CDN da hospedagem corta requisições acima de ~55 s e
+- **Jobs em segundo plano por causa da CDN.** Na primeira hospedagem, a CDN cortava requisições acima de ~55 s e
   escrever uma notícia pode levar mais: as rotas respondem na hora e o resultado fica no banco.
 - **Base compartilhada com os sites irmãos.** Servidor, robô, painel e páginas legais vêm do
   [Vibecoin](https://github.com/evssousa/vibecoin) e do [Respawnou](https://github.com/evssousa/respawnou),
