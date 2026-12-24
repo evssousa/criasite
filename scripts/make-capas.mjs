@@ -350,6 +350,63 @@ const ARTES = {
     ${checks}
   </g>`;
   },
+  // Página saindo do computador para a nuvem (2ª leva de IA, publicar).
+  publicarIa: () => `<g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="420" y="300" width="170" height="108" rx="12" fill="#eef1fb" stroke="${N}" stroke-width="5"/>
+    <path d="M410 424 h190" stroke="${N}" stroke-width="12"/>
+    <rect x="438" y="318" width="80" height="12" rx="6" fill="${N}"/><rect x="438" y="340" width="130" height="8" rx="4" fill="#cdd5ef"/><rect x="438" y="356" width="104" height="8" rx="4" fill="#cdd5ef"/>
+    <rect x="438" y="376" width="56" height="16" rx="8" fill="${L}"/>
+    <path d="M506 276 C 520 244 566 240 606 262 M592 244 l16 19 -24 6" stroke="${L}" stroke-width="7" fill="none"/>
+    <path d="M660 380 a38 38 0 0 1 -4 -76 a54 54 0 0 1 102 -12 a44 44 0 0 1 4 88 Z" fill="${N}"/>
+    <path d="M710 360 v-42 M692 334 l18 -18 18 18" stroke="${LC}" stroke-width="8" fill="none"/>
+    <rect x="646" y="404" width="130" height="24" rx="12" fill="#eef1fb" stroke="#cdd5ef" stroke-width="3"/><circle cx="662" cy="416" r="5" fill="#3ee0b0"/><rect x="676" y="412" width="78" height="8" rx="4" fill="${N}"/>
+  </g>`,
+
+  // Folha com faísca à frente de cópias iguais, sob a lupa da busca (2ª leva de IA, texto e Google).
+  textoGoogle: () => `<g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="574" y="250" width="150" height="176" rx="12" fill="#dde3f6"/>
+    <rect x="554" y="242" width="150" height="176" rx="12" fill="#eef1fb" stroke="#cdd5ef" stroke-width="3"/>
+    <rect x="430" y="236" width="190" height="196" rx="14" fill="#fff" stroke="${N}" stroke-width="5"/>
+    <path d="${FAISCA}" fill="${L}" transform="translate(442 244) scale(1.6)"/>
+    <rect x="486" y="258" width="104" height="13" rx="6" fill="${N}"/>
+    ${[296, 314, 332, 368, 386].map((y, i) => `<rect x="452" y="${y}" width="${[140, 146, 96, 144, 110][i]}" height="8" rx="4" fill="${i === 3 ? LC : "#cdd5ef"}"/>`).join("")}
+    <circle cx="700" cy="336" r="52" fill="#fff" stroke="${N}" stroke-width="11"/>
+    <path d="M738 374 l42 44" stroke="${N}" stroke-width="16" fill="none"/>
+    <path d="M677 337 l16 16 l30 -33" stroke="${L}" stroke-width="10" fill="none"/>
+  </g>`,
+
+  // Cartão cinza com linhas iguais que vira balão de fala com voz própria (2ª leva de IA, textos).
+  vozPropria: () => `<g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="416" y="262" width="140" height="140" rx="16" fill="#eef1fb" stroke="#cdd5ef" stroke-width="3"/>
+    ${[286, 308, 330, 352, 374].map((y) => `<rect x="436" y="${y}" width="100" height="9" rx="4" fill="#cdd5ef"/>`).join("")}
+    <path d="M574 332 h42 M604 318 l14 14 -14 14" stroke="${L}" stroke-width="7" fill="none"/>
+    <path d="M654 246 h112 a18 18 0 0 1 18 18 v112 a18 18 0 0 1 -18 18 h-70 l-30 30 v-30 h-12 a18 18 0 0 1 -18 -18 v-112 a18 18 0 0 1 18 -18 Z" fill="${N}"/>
+    <rect x="656" y="270" width="92" height="13" rx="6" fill="${LC}"/><rect x="656" y="298" width="108" height="9" rx="4" fill="#fff"/><rect x="656" y="318" width="64" height="9" rx="4" fill="#fff"/><rect x="656" y="338" width="96" height="9" rx="4" fill="#fff"/>
+    <rect x="656" y="360" width="50" height="16" rx="8" fill="${L}"/>
+  </g>`,
+
+  // Janela rachada e seta de volta para a versão boa (2ª leva de IA, a IA quebrou o site).
+  voltar: () => `<g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="420" y="272" width="150" height="124" rx="12" fill="#eef1fb" stroke="${N}" stroke-width="5"/>
+    <path d="M420 300 h150" stroke="${N}" stroke-width="5"/>
+    <circle cx="495" cy="348" r="26" fill="#3ee0b0"/><path d="M483 348 l9 9 l16 -18" stroke="#fff" stroke-width="6" fill="none"/>
+    <rect x="630" y="272" width="150" height="124" rx="12" fill="#fff0e5" stroke="${L}" stroke-width="5"/>
+    <path d="M630 300 h150" stroke="${L}" stroke-width="5"/>
+    <path d="M706 272 l-14 34 24 22 -26 28 18 40" stroke="${N}" stroke-width="6" fill="none"/>
+    <path d="M700 254 C 670 230 560 226 512 252 M532 234 l-22 19 28 8" stroke="${L}" stroke-width="8" fill="none"/>
+    <path d="M440 428 h320" stroke="#cdd5ef" stroke-width="5"/><circle cx="495" cy="428" r="11" fill="${N}"/><circle cx="600" cy="428" r="8" fill="#cdd5ef"/><circle cx="705" cy="428" r="11" fill="${L}"/>
+  </g>`,
+
+  // Balão com faísca e caminho que se divide: seguir ou tomar cuidado (2ª leva de IA, vibe coding).
+  bifurcacao: () => `<g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M438 280 h104 a16 16 0 0 1 16 16 v62 a16 16 0 0 1 -16 16 h-64 l-26 24 v-24 h-14 a16 16 0 0 1 -16 -16 v-62 a16 16 0 0 1 16 -16 Z" fill="${N}"/>
+    <path d="${FAISCA}" fill="${LC}" transform="translate(456 299) scale(2.8)"/>
+    <path d="M576 330 h34 C 640 330 636 282 672 282 M610 330 C 640 330 636 386 672 386" stroke="#cdd5ef" stroke-width="8" fill="none"/>
+    <circle cx="728" cy="282" r="42" fill="#3ee0b0"/><path d="M709 282 l13 13 l25 -27" stroke="#fff" stroke-width="9" fill="none"/>
+    <path d="M728 348 l46 78 h-92 Z" fill="${L}" stroke="${L}" stroke-width="8"/>
+    <path d="M728 374 v22" stroke="#fff" stroke-width="8"/><circle cx="728" cy="412" r="5" fill="#fff"/>
+  </g>`,
+
   // Folha da política com item marcado + escudo com cadeado (3ª leva, privacidade).
   privacidade: () => `<g stroke-linecap="round" stroke-linejoin="round">
     <rect x="440" y="240" width="180" height="190" rx="14" fill="#eef1fb" stroke="${N}" stroke-width="4"/>
@@ -640,6 +697,42 @@ export const CAPAS = [
     etapa: "revisar",
     arte: "qualidade",
     alt: "Ilustração do rascunho de uma página ao lado de três selos aprovados: uma lupa de busca, um círculo de contraste e um raio de velocidade.",
+  },
+  // 2ª leva do roteiro de IA (migration 016)
+  {
+    slug: "publicar-site-feito-com-ia",
+    trilha: "ia",
+    etapa: "publicar",
+    arte: "publicarIa",
+    alt: "Ilustração de um computador portátil com uma página pronta e uma seta laranja que leva até uma nuvem azul-marinho, com a barra de endereço logo abaixo.",
+  },
+  {
+    slug: "texto-feito-com-ia-prejudica-no-google",
+    trilha: "ia",
+    etapa: "revisar",
+    arte: "textoGoogle",
+    alt: "Ilustração de uma folha de texto com uma faísca de IA, à frente de cópias iguais, e uma lupa de busca com um sinal de aprovado em laranja.",
+  },
+  {
+    slug: "textos-do-site-com-ia-sem-parecer-generico",
+    trilha: "ia",
+    etapa: "pedir",
+    arte: "vozPropria",
+    alt: "Ilustração de um cartão cinza com linhas todas iguais e uma seta laranja que o transforma em um balão de fala azul-marinho com texto variado.",
+  },
+  {
+    slug: "ia-quebrou-o-site-o-que-fazer",
+    trilha: "ia",
+    etapa: "revisar",
+    arte: "voltar",
+    alt: "Ilustração de uma janela de site rachada, em laranja, com uma seta que volta para a janela anterior, inteira e com sinal verde de aprovado.",
+  },
+  {
+    slug: "o-que-e-vibe-coding",
+    trilha: "ia",
+    etapa: "planejar",
+    arte: "bifurcacao",
+    alt: "Ilustração de um balão de conversa com a faísca da IA e um caminho que se divide em dois: um sinal verde de seguir e um alerta laranja.",
   },
 ];
 

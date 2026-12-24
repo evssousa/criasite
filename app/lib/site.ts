@@ -90,10 +90,15 @@ export const GUIDE_ORDER = [
   "manutencao-do-site-backup-e-atualizacoes",
   "site-fora-do-ar-o-que-fazer",
   // Guias do roteiro "Criar site com IA" (tag "Com IA"): depois dos clássicos, dentro de cada nível.
+  "o-que-e-vibe-coding",
   "criar-site-com-ia-do-jeito-certo",
   "prompt-para-criar-site-com-ia",
+  "textos-do-site-com-ia-sem-parecer-generico",
   "site-feito-com-ia-seo-acessibilidade-e-velocidade",
+  "texto-feito-com-ia-prejudica-no-google",
+  "ia-quebrou-o-site-o-que-fazer",
   "seguranca-ao-criar-site-com-ia",
+  "publicar-site-feito-com-ia",
   "arquivo-de-instrucoes-para-assistente-de-codigo",
   "como-revisar-codigo-gerado-por-ia",
   "skills-para-assistentes-de-ia",
@@ -401,7 +406,7 @@ export const AI_TRACK: AiStep[] = [
     title: "Planeje antes de pedir",
     short: "Planejar",
     text: "Escreva em um parágrafo o que o site precisa ter, para quem é e o que fica de fora. Domínio, hospedagem e contas no seu nome continuam sendo decisão sua, não da IA.",
-    guides: ["criar-site-com-ia-do-jeito-certo"],
+    guides: ["criar-site-com-ia-do-jeito-certo", "o-que-e-vibe-coding"],
     tools: ["quanto-custa-um-site"],
   },
   {
@@ -417,7 +422,7 @@ export const AI_TRACK: AiStep[] = [
     title: "Peça em partes pequenas",
     short: "Pedir",
     text: "Uma página ou uma mudança por pedido, com objetivo, público e restrições. Salve uma versão antes de cada pedido para poder voltar.",
-    guides: ["prompt-para-criar-site-com-ia"],
+    guides: ["prompt-para-criar-site-com-ia", "textos-do-site-com-ia-sem-parecer-generico"],
     tools: ["prompt-para-site", "contraste-cores"],
   },
   {
@@ -425,7 +430,12 @@ export const AI_TRACK: AiStep[] = [
     title: "Revise e teste o que a IA fez",
     short: "Revisar",
     text: "Leia o que mudou, teste no celular e confira formulários, títulos, contraste e peso das imagens antes de publicar.",
-    guides: ["como-revisar-codigo-gerado-por-ia", "site-feito-com-ia-seo-acessibilidade-e-velocidade"],
+    guides: [
+      "como-revisar-codigo-gerado-por-ia",
+      "site-feito-com-ia-seo-acessibilidade-e-velocidade",
+      "texto-feito-com-ia-prejudica-no-google",
+      "ia-quebrou-o-site-o-que-fazer",
+    ],
     tools: ["meta-tags", "comprimir-imagem"],
   },
   {
@@ -433,7 +443,7 @@ export const AI_TRACK: AiStep[] = [
     title: "Proteja e publique",
     short: "Publicar",
     text: "Senha, chave de API e dado de cliente não vão para o chat nem para o código. O checklist de lançamento vale para qualquer site, feito com IA ou não.",
-    guides: ["seguranca-ao-criar-site-com-ia", "checklist-de-lancamento-do-site"],
+    guides: ["seguranca-ao-criar-site-com-ia", "publicar-site-feito-com-ia", "checklist-de-lancamento-do-site"],
     tools: ["status-http"],
   },
   {
