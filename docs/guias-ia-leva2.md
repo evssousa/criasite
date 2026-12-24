@@ -1,7 +1,17 @@
-# 2ª leva de guias de IA: lista de temas
+# 2ª leva de guias de IA
 
-**Status (2026-12-24): esperando o dono escolher.** Depois: escrever com as regras de `ia-desenvolvimento.md` (B.0), migration
-`016` (ou o próximo número livre), capas em `make-capas.mjs` e slugs em `GUIDE_ORDER` (`app/lib/site.ts`).
+**Status: publicados em 2026-12-24** os temas 1 a 5, aprovados pelo dono. Conferido em produção: páginas, capas, sitemap, lista de
+guias, roteiro e links internos. Migration `016_guias_ia_leva2.sql`, capas em `make-capas.mjs`, ordem em `GUIDE_ORDER` e etapas em `AI_TRACK`.
+
+| Tema | Endereço em `/guias/` | Palavras |
+|---|---|---|
+| 1 | `publicar-site-feito-com-ia` | 938 |
+| 2 | `texto-feito-com-ia-prejudica-no-google` | 881 |
+| 3 | `textos-do-site-com-ia-sem-parecer-generico` | 860 |
+| 4 | `ia-quebrou-o-site-o-que-fazer` | 893 |
+| 5 | `o-que-e-vibe-coding` | 878 |
+
+Todos nível 1, tag "Com IA". Os guias antigos ainda não têm link no texto para estes; a ligação é pelo roteiro.
 
 ## Dados usados
 

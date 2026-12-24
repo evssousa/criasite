@@ -2,6 +2,7 @@
 
 O que já foi feito, mais recente no topo. **Só consulta:** o que falta está no [README.md](README.md). Procure por palavra em vez de ler inteiro.
 
+- 2026-12-24: 2ª leva de guias de IA no ar (5 guias, migration 016, capas próprias, no roteiro `/criar-site-com-ia`): [guias-ia-leva2.md](guias-ia-leva2.md).
 - 2026-12-24: documentação reorganizada. O README passou a ter só metas, próximos passos e pendências; o texto anterior está abaixo.
 
 ---
