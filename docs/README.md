@@ -22,7 +22,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ falta
 
 ## Próximos passos
 
-1. Lista de temas da 2ª leva de guias de IA, com os dados do Search Console, para o dono escolher (P)
+1. Dono escolher os temas da 2ª leva de guias de IA na lista pronta: [guias-ia-leva2.md](guias-ia-leva2.md) (P)
 2. Escrever e publicar a 2ª leva de guias de IA (M)
 3. Aplicar aqui o que a recusa do Respawnou ensinou: páginas finas fora do Google e menos notícias reescritas por dia (M)
 4. Pedir o AdSense, depois de 2 e 3 (P)
@@ -30,7 +30,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ falta
 
 ## Pendências suas
 
-- **Temas da 2ª leva:** escolher na lista que o Claude mandar.
+- **Temas da 2ª leva:** escolher na lista de [guias-ia-leva2.md](guias-ia-leva2.md) (recomendados: 1 a 5).
 - **AdSense:** fazer o pedido na sua conta quando o Claude avisar que está pronto.
 - **Antes do 1º contrato de publicidade:** ver com um contador como cobrar e emitir nota.
 - **Backup fora da VPS:** opcional, criar a conta grátis no Backblaze B2.
@@ -52,7 +52,7 @@ Congelado: só entra em Próximos passos quando as 8 metas estiverem prontas, ou
 **Uso no dia a dia:** [arquitetura](arquitetura.md) · [ferramentas](ferramentas.md) · [robô](automacao.md) · [painel de visitas](painel-visitas.md) ·
 [deploy na VPS](deploy-vps.md)
 
-**Ligados ao que falta:** [criar site com IA](ia-desenvolvimento.md) · [modelo dos guias](guias.md) · [capas](capas.md)
+**Ligados ao que falta:** [temas da 2ª leva de IA](guias-ia-leva2.md) · [criar site com IA](ia-desenvolvimento.md) · [modelo dos guias](guias.md) · [capas](capas.md)
 
 **Planos já executados (consulta):** [guias, 2ª leva](guias-leva2.md) · [guias, 3ª leva](guias-leva3.md) · [Está fora do ar?](ferramenta-fora-do-ar.md) ·
 [gerador de instruções](ferramenta-instrucoes-ia.md) · [gerador de prompt](ferramenta-prompt-site.md) · [Quanto custa um site](orcamento-site.md) ·
